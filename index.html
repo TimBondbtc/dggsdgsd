@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AlpenAgent - Nie wieder verpasste Anrufe</title>
+<meta content="Mehrsprachige KI-Rezeption für Schweizer KMU. 24/7 mit Übergabe an Mitarbeitende. Inbetriebnahme in 7 Tagen." name="description"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Schema.org -->
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AlpenAgent",
+      "description": "Mehrsprachige KI-Rezeption für Schweizer KMU",
+      "url": "https://alpenagent.ch"
+    }
+    </script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="cursor-glow"></div>
+<div id="particles-bg"></div>
+<!-- Header -->
+<header class="header" id="header">
+<div class="container">
+<div class="header__content">
+<div class="header__logo">
+<img alt="AlpenAgent Logo" class="logo-image" src="logo.png"/>
+<span class="logo-text">AlpenAgent</span>
+</div>
+<nav class="header__nav">
+<a class="nav-link" data-i18n="nav-solutions" href="#solutions">Lösungen</a>
+<a class="nav-link" data-i18n="nav-how" href="#how-it-works">Funktionsweise</a>
+<a class="nav-link" data-i18n="nav-results" href="#results">Ergebnisse</a>
+<a class="nav-link" data-i18n="nav-faq" href="#faq">FAQ</a>
+<a class="nav-link" data-i18n="nav-contact" href="#contact">Kontakt</a>
+</nav>
+<div class="header__actions">
+<div class="language-switcher">
+<button class="lang-btn active" data-lang="de"><span class="flag flag-de"></span> DE</button>
+<button class="lang-btn" data-lang="en"><span class="flag flag-gb"></span> EN</button>
+<button class="lang-btn" data-lang="fr"><span class="flag flag-fr"></span> FR</button>
+<button class="lang-btn" data-lang="it"><span class="flag flag-it"></span> IT</button>
+</div>
+<a class="btn btn--primary btn--glow" data-evt="cta" data-i18n="cta-contact" href="#contact">7 Tage kostenlos testen</a>
+</div>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle mobile menu" class="mobile-menu-toggle" id="mobile-menu-toggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Navigation Overlay -->
+<div class="mobile-nav-overlay" id="mobile-nav-overlay">
+<button aria-label="Close mobile menu" class="mobile-menu-close" id="mobile-menu-close">
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<nav class="mobile-nav">
+<a class="mobile-nav-link" data-i18n="nav-solutions" href="#solutions">Lösungen</a>
+<a class="mobile-nav-link" data-i18n="nav-how" href="#how-it-works">Funktionsweise</a>
+<a class="mobile-nav-link" data-i18n="nav-results" href="#results">Ergebnisse</a>
+<a class="mobile-nav-link" data-i18n="nav-faq" href="#faq">FAQ</a>
+<a class="mobile-nav-link" data-i18n="nav-contact" href="#contact">Kontakt</a>
+<div class="mobile-nav-actions">
+<div class="mobile-language-switcher">
+<button class="mobile-lang-btn active" data-lang="de"><span class="flag flag-de"></span> DE</button>
+<button class="mobile-lang-btn" data-lang="en"><span class="flag flag-gb"></span> EN</button>
+<button class="mobile-lang-btn" data-lang="fr"><span class="flag flag-fr"></span> FR</button>
+<button class="mobile-lang-btn" data-lang="it"><span class="flag flag-it"></span> IT</button>
+</div>
+<a class="btn btn--primary btn--glow mobile-cta-btn" data-evt="cta" data-i18n="cta-contact" href="#contact">7 Tage kostenlos testen</a>
+</div>
+</nav>
+</div>
+<!-- Hero Section -->
+<section class="hero" id="hero">
+<div class="container">
+<div class="hero__animation">
+<img alt="Animated energy orb" class="hero-poster" decoding="async" fetchpriority="low" height="600" src="hero-poster.png" width="800">
+<img alt="" class="hero-gif" decoding="async" height="600" src="hero.gif" width="800"/>
+</img></div>
+<div class="hero__content">
+<h1 class="hero__title">
+<span class="typing-text" data-i18n="hero-title">Nie wieder verpasste Anrufe</span>
+</h1>
+<p class="hero__subtitle" data-i18n="hero-subtitle">
+                    Mehrsprachige KI-Rezeption für Schweizer KMU. 24/7 mit Übergabe an Mitarbeitende. Inbetriebnahme in 7 Tagen.
+                </p>
+<div class="hero__actions">
+<!-- <a href="#contact" class="btn btn--primary btn--lg btn--glow" data-evt="cta" data-i18n="cta-contact">Kontakt aufnehmen</a> -->
+<a class="btn btn--outline btn--lg demo-btn" data-evt="demo" data-i18n="cta-demo" href="#contact">Demo anfordern</a>
+<a class="btn btn--outline btn--lg demo-btn" href="https://wa.me/41315880146">
+<svg height="32" viewbox="0 0 48 48" width="32" x="0px" xmlns="http://www.w3.org/2000/svg" y="0px">
+<path d="M4.9,43.3l2.7-9.8C5.9,30.6,5,27.3,5,24C5,13.5,13.5,5,24,5c5.1,0,9.8,2,13.4,5.6	C41,14.2,43,18.9,43,24c0,10.5-8.5,19-19,19c0,0,0,0,0,0h0c-3.2,0-6.3-0.8-9.1-2.3L4.9,43.3z" fill="#fff"></path><path d="M4.9,43.8c-0.1,0-0.3-0.1-0.4-0.1c-0.1-0.1-0.2-0.3-0.1-0.5L7,33.5c-1.6-2.9-2.5-6.2-2.5-9.6	C4.5,13.2,13.3,4.5,24,4.5c5.2,0,10.1,2,13.8,5.7c3.7,3.7,5.7,8.6,5.7,13.8c0,10.7-8.7,19.5-19.5,19.5c-3.2,0-6.3-0.8-9.1-2.3	L5,43.8C5,43.8,4.9,43.8,4.9,43.8z" fill="#fff"></path><path d="M24,5c5.1,0,9.8,2,13.4,5.6C41,14.2,43,18.9,43,24c0,10.5-8.5,19-19,19h0c-3.2,0-6.3-0.8-9.1-2.3	L4.9,43.3l2.7-9.8C5.9,30.6,5,27.3,5,24C5,13.5,13.5,5,24,5 M24,43L24,43L24,43 M24,43L24,43L24,43 M24,4L24,4C13,4,4,13,4,24	c0,3.4,0.8,6.7,2.5,9.6L3.9,43c-0.1,0.3,0,0.7,0.3,1c0.2,0.2,0.4,0.3,0.7,0.3c0.1,0,0.2,0,0.3,0l9.7-2.5c2.8,1.5,6,2.2,9.2,2.2	c11,0,20-9,20-20c0-5.3-2.1-10.4-5.8-14.1C34.4,6.1,29.4,4,24,4L24,4z" fill="#cfd8dc"></path><path d="M35.2,12.8c-3-3-6.9-4.6-11.2-4.6C15.3,8.2,8.2,15.3,8.2,24c0,3,0.8,5.9,2.4,8.4L11,33l-1.6,5.8	l6-1.6l0.6,0.3c2.4,1.4,5.2,2.2,8,2.2h0c8.7,0,15.8-7.1,15.8-15.8C39.8,19.8,38.2,15.8,35.2,12.8z" fill="#40c351"></path><path clip-rule="evenodd" d="M19.3,16c-0.4-0.8-0.7-0.8-1.1-0.8c-0.3,0-0.6,0-0.9,0	s-0.8,0.1-1.3,0.6c-0.4,0.5-1.7,1.6-1.7,4s1.7,4.6,1.9,4.9s3.3,5.3,8.1,7.2c4,1.6,4.8,1.3,5.7,1.2c0.9-0.1,2.8-1.1,3.2-2.3	c0.4-1.1,0.4-2.1,0.3-2.3c-0.1-0.2-0.4-0.3-0.9-0.6s-2.8-1.4-3.2-1.5c-0.4-0.2-0.8-0.2-1.1,0.2c-0.3,0.5-1.2,1.5-1.5,1.9	c-0.3,0.3-0.6,0.4-1,0.1c-0.5-0.2-2-0.7-3.8-2.4c-1.4-1.3-2.4-2.8-2.6-3.3c-0.3-0.5,0-0.7,0.2-1c0.2-0.2,0.5-0.6,0.7-0.8	c0.2-0.3,0.3-0.5,0.5-0.8c0.2-0.3,0.1-0.6,0-0.8C20.6,19.3,19.7,17,19.3,16z" fill="#fff" fill-rule="evenodd"></path>
+</svg>
+<span data-i18n="cta-whatsapp">Whatsapp</span>
+</a>
+</div>
+<div class="hero__badges">
+<div class="badge floating" data-i18n="badge-24-7">24/7-Antwort</div>
+<div class="badge floating" data-delay="200">DE/EN/FR/IT</div>
+<div class="badge floating" data-delay="400" data-i18n="badge-compliant">Schweizer Datenschutzkonform</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Problem Value Section -->
+<section class="problem-value" id="problem-value">
+<div class="container">
+<div class="cards-grid">
+<div class="value-card card-animate" data-delay="0">
+<div class="value-card__icon">📞</div>
+<h3 data-i18n="problem-1-title">Verpasste Anrufe</h3>
+<p data-i18n="problem-1-text">KMU beantworten nur etwa 38 % der eingehenden Anrufe; 24 % erhalten überhaupt keine Antwort. Voicemail erreicht nur einen kleinen Teil der Anrufer.</p>
+</div>
+<div class="value-card card-animate" data-delay="200">
+<div class="value-card__icon">⚡</div>
+<h3 data-i18n="problem-2-title">Schnelle Antwort</h3>
+<p data-i18n="problem-2-text">Antworten Sie innerhalb von 5 Minuten: Die Chance auf eine Kontaktaufnahme ist 100-mal höher und die Chance auf eine Qualifizierung 21-mal höher als nach 30 Minuten. Antworten innerhalb von 1 Minute führen zu einer um ≈391 % höheren Konvertierung.</p>
+</div>
+<div class="value-card card-animate" data-delay="400">
+<div class="value-card__icon">🌙</div>
+<h3 data-i18n="problem-3-title">24/7 Verfügbarkeit</h3>
+<p data-i18n="problem-3-text">Anfragen außerhalb der Geschäftszeiten werden immer noch erfolgreich bearbeitet, wenn sie schnell beantwortet werden. Durch die sofortige Reaktion werden Leads geschützt, die Sie verpassen würden, wenn niemand im Dienst ist.</p>
+</div>
+</div>
+<div class="section-cta">
+<a class="btn btn--primary btn--glow" data-i18n="cta-calculate" href="#results">Verlust berechnen</a>
+</div>
+</div>
+</section>
+<!-- Studies Section -->
+<section class="studies" id="studies">
+<div class="container">
+<div class="studies-grid">
+<div class="study-item fade-in">
+<blockquote data-i18n="study-1-text">"Bei Unternehmen, die innerhalb einer Stunde Kontakt mit potenziellen Kunden aufnahmen, war die Wahrscheinlichkeit, diese zu qualifizieren, fast siebenmal höher als bei Unternehmen, die länger warteten."</blockquote>
+<div class="flex items-center gap-4">
+<cite data-i18n="study-1-source">Harvard Business Review</cite>
+<a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank">
+<svg fill="none" height="24px" viewbox="0 0 24 24" width="24px" xmlns="http://www.w3.org/2000/svg">
+<g id="Interface / External_Link">
+<path d="M10.0002 5H8.2002C7.08009 5 6.51962 5 6.0918 5.21799C5.71547 5.40973 5.40973 5.71547 5.21799 6.0918C5 6.51962 5 7.08009 5 8.2002V15.8002C5 16.9203 5 17.4801 5.21799 17.9079C5.40973 18.2842 5.71547 18.5905 6.0918 18.7822C6.5192 19 7.07899 19 8.19691 19H15.8031C16.921 19 17.48 19 17.9074 18.7822C18.2837 18.5905 18.5905 18.2839 18.7822 17.9076C19 17.4802 19 16.921 19 15.8031V14M20 9V4M20 4H15M20 4L13 11" id="Vector" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</g>
+</svg>
+</a>
+</div>
+</div>
+<div class="study-item fade-in" data-delay="200">
+<blockquote data-i18n="study-2-text">"Die Kontaktchancen sind 100-mal höher und die Qualifikation 21-mal höher, wenn innerhalb von 5 Minuten geantwortet wird, im Vergleich zu 30 Minuten. Ein Anruf innerhalb von 1 Minute erhöht die Konvertierungswahrscheinlichkeit von Interessenten um 391 %."</blockquote>
+<div class="flex items-center gap-4">
+<cite data-i18n="study-2-source">Hubspot</cite>
+<a href="https://cdn2.hubspot.net/hub/25649/file-13535879-pdf/docs/mit_study.pdf" target="_blank">
+<svg fill="none" height="24px" viewbox="0 0 24 24" width="24px" xmlns="http://www.w3.org/2000/svg">
+<g id="Interface / External_Link">
+<path d="M10.0002 5H8.2002C7.08009 5 6.51962 5 6.0918 5.21799C5.71547 5.40973 5.40973 5.71547 5.21799 6.0918C5 6.51962 5 7.08009 5 8.2002V15.8002C5 16.9203 5 17.4801 5.21799 17.9079C5.40973 18.2842 5.71547 18.5905 6.0918 18.7822C6.5192 19 7.07899 19 8.19691 19H15.8031C16.921 19 17.48 19 17.9074 18.7822C18.2837 18.5905 18.5905 18.2839 18.7822 17.9076C19 17.4802 19 16.921 19 15.8031V14M20 9V4M20 4H15M20 4L13 11" id="Vector" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</g>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="comparison" id="comparison">
+<div class="container">
+<h2 class="section-title" data-i18n="comparison-title">Wie sich Ihr Service mit AlpenAgent verändert</h2>
+<div class="comparison-table">
+<!-- Table Header -->
+<div class="comparison-header">
+<div class="comparison-feature-header">
+<span class="feature-icon">⚡</span>
+<span data-i18n="comparison-features">Features</span>
+</div>
+<div class="comparison-current-header">
+<!-- <span class="current-icon">📞</span> -->
+<span data-i18n="comparison-now">Vor</span>
+<span class="current-badge" data-i18n="comparison-current-badge">Aktuell</span>
+</div>
+<div class="comparison-alpen-header">
+<!-- <span class="alpen-icon">🚀</span> -->
+<span data-i18n="comparison-alpen">Mit AlpenAgent</span>
+<span class="alpen-badge" data-i18n="comparison-alpen-badge">Empfohlen</span>
+</div>
+</div>
+<!-- Table Rows -->
+<div class="comparison-row">
+<div class="comparison-feature">
+<span class="feature-icon-small">⏰</span>
+<span data-i18n="comp-feature-1">Sofortige Antwort 24/7</span>
+</div>
+<div class="comparison-current">
+<span class="status-icon status-no">❌</span>
+<span class="status-text" data-i18n="comp-status-no">Nicht verfügbar</span>
+</div>
+<div class="comparison-alpen check-animate">
+<span class="status-icon status-yes">✅</span>
+<span class="status-text" data-i18n="comp-status-yes">Verfügbar</span>
+</div>
+</div>
+<div class="comparison-row">
+<div class="comparison-feature">
+<span class="feature-icon-small">🌍</span>
+<span data-i18n="comp-feature-2">Mehrsprachig DE/EN/FR/IT</span>
+</div>
+<div class="comparison-current">
+<span class="status-icon status-no">❌</span>
+<span class="status-text" data-i18n="comp-status-no">Nicht verfügbar</span>
+</div>
+<div class="comparison-alpen check-animate" data-delay="200">
+<span class="status-icon status-yes">✅</span>
+<span class="status-text" data-i18n="comp-status-yes">Verfügbar</span>
+</div>
+</div>
+<div class="comparison-row">
+<div class="comparison-feature">
+<span class="feature-icon-small">🤝</span>
+<span data-i18n="comp-feature-3">Eskalation an Menschen</span>
+</div>
+<div class="comparison-current">
+<span class="status-icon status-no">❌</span>
+<span class="status-text" data-i18n="comp-status-no">Nicht verfügbar</span>
+</div>
+<div class="comparison-alpen check-animate" data-delay="400">
+<span class="status-icon status-yes">✅</span>
+<span class="status-text" data-i18n="comp-status-yes">Verfügbar</span>
+</div>
+</div>
+<div class="comparison-row">
+<div class="comparison-feature">
+<span class="feature-icon-small">📋</span>
+<span data-i18n="comp-feature-4">Anfrage-Erfassung und Rückruf</span>
+</div>
+<div class="comparison-current">
+<span class="status-icon status-no">❌</span>
+<span class="status-text" data-i18n="comp-status-no">Nicht verfügbar</span>
+</div>
+<div class="comparison-alpen check-animate" data-delay="600">
+<span class="status-icon status-yes">✅</span>
+<span class="status-text" data-i18n="comp-status-yes">Verfügbar</span>
+</div>
+</div>
+<div class="comparison-row">
+<div class="comparison-feature">
+<span class="feature-icon-small">💰</span>
+<span data-i18n="comp-feature-5">Feste Kosten ausserhalb der Geschäftszeiten</span>
+</div>
+<div class="comparison-current">
+<span class="status-icon status-no">❌</span>
+<span class="status-text" data-i18n="comp-status-no">Nicht verfügbar</span>
+</div>
+<div class="comparison-alpen check-animate" data-delay="800">
+<span class="status-icon status-yes">✅</span>
+<span class="status-text" data-i18n="comp-status-yes">Verfügbar</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="how-it-works" id="how-it-works">
+<div class="container">
+<h2 class="section-title" data-i18n="how-title">Wie es funktioniert</h2>
+<div class="steps-grid">
+<div class="step-card step-animate" data-step="1">
+<div class="step-number">1</div>
+<div class="step-icon">📱</div>
+<h3 data-i18n="step-1-title">Pick-up &lt;1s</h3>
+<p data-i18n="step-1-text">Sprache und Anrufzweck erkennen</p>
+</div>
+<div class="step-card step-animate" data-delay="200" data-step="2">
+<div class="step-number">2</div>
+<div class="step-icon">💬</div>
+<h3 data-i18n="step-2-title">Antwort &amp; Terminwunsch</h3>
+<p data-i18n="step-2-text">Daten erfassen, Bestätigung senden</p>
+</div>
+<div class="step-card step-animate" data-delay="400" data-step="3">
+<div class="step-number">3</div>
+<div class="step-icon">🤝</div>
+<h3 data-i18n="step-3-title">Übergabe</h3>
+<p data-i18n="step-3-text">Verbindung zu Mitarbeiter oder Ticket erstellen</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Use Cases -->
+<section class="use-cases" id="use-cases">
+<div class="container">
+<h2 class="section-title" data-i18n="use-cases-title">Anwendungsfälle</h2>
+<div class="cards-grid">
+<div class="use-case-card hover-scale">
+<div class="use-case-icon">🦷</div>
+<h3 data-i18n="use-case-1-title">Zahnärzte</h3>
+<ul>
+<li data-i18n="use-case-1-benefit-1">Reduziert No-Shows um 40%</li>
+<li data-i18n="use-case-1-benefit-2">Erfasst Notfälle nach Feierabend</li>
+<li data-i18n="use-case-1-benefit-3">Basis-Triage ohne Diagnose</li>
+</ul>
+</div>
+<div class="use-case-card hover-scale" data-delay="200">
+<div class="use-case-icon">🏨</div>
+<h3 data-i18n="use-case-2-title">Hotels/Restaurants</h3>
+<ul>
+<li data-i18n="use-case-2-benefit-1">Buchungen nach 18:00</li>
+<li data-i18n="use-case-2-benefit-2">Mehrsprachige Gästebetreuung</li>
+<li data-i18n="use-case-2-benefit-3">Sanfter Upsell</li>
+</ul>
+</div>
+<div class="use-case-card hover-scale" data-delay="400">
+<div class="use-case-icon">🔧</div>
+<h3 data-i18n="use-case-3-title">Werkstatt/Service</h3>
+<ul>
+<li data-i18n="use-case-3-benefit-1">Alle Anfragen erfasst</li>
+<li data-i18n="use-case-3-benefit-2">Status-Updates</li>
+<li data-i18n="use-case-3-benefit-3">Nie wieder 'besetzt'</li>
+</ul>
+</div>
+</div>
+<p class="disclaimer" data-i18n="use-cases-disclaimer">Szenarios werden für jede Branche individuell angepasst</p>
+</div>
+</section>
+<!-- Other Agents -->
+<section class="other-agents" id="solutions">
+<div class="container">
+<h2 class="section-title" data-i18n="other-agents-title">Lösungen über die Rezeption hinaus</h2>
+<div class="agents-grid">
+<div class="agent-item fade-in" data-i18n="agent-1">Review-Collector</div>
+<div class="agent-item fade-in" data-delay="100" data-i18n="agent-2">No-Show-Killer</div>
+<div class="agent-item fade-in" data-delay="200" data-i18n="agent-3">WhatsApp/SMS-Responder</div>
+<div class="agent-item fade-in" data-delay="300" data-i18n="agent-4">Lead-Qualifier</div>
+<div class="agent-item fade-in" data-delay="400" data-i18n="agent-5">After-Hours Concierge</div>
+<div class="agent-item fade-in" data-delay="500" data-i18n="agent-6">Order/Repair Status Bot</div>
+<div class="agent-item fade-in" data-delay="600" data-i18n="agent-7">Overflow IVR</div>
+<div class="agent-item fade-in" data-delay="700" data-i18n="agent-8">Call-Back Scheduler</div>
+</div>
+<p class="section-note" data-i18n="other-agents-note">Wir besprechen Ihre Problemstelle und entwickeln einen massgeschneiderten Agenten für Ihren Prozess</p>
+</div>
+</section>
+<!-- Results Calculator -->
+<section class="results" id="results">
+<div class="container">
+<h2 class="section-title" data-i18n="calculator-title">Berechnen Sie Ihre Verluste</h2>
+<div class="calculator-card">
+<div class="calculator-inputs">
+<div class="input-group">
+<label data-i18n="calc-calls-month">Anrufe pro Monat</label>
+<input id="calls-month" min="1" type="number" value="500"/>
+</div>
+<div class="input-group">
+<label data-i18n="calc-missed-percent">Verpasste Anrufe %</label>
+<input id="missed-percent" max="100" min="0" type="number" value="30"/>
+</div>
+<div class="input-group">
+<label data-i18n="calc-conversion">Konversionsrate %</label>
+<input id="conversion-rate" max="100" min="0" type="number" value="20"/>
+</div>
+<div class="input-group">
+<label data-i18n="calc-avg-value">Durchschn. Auftragswert CHF</label>
+<input id="avg-value" min="1" type="number" value="250"/>
+</div>
+</div>
+<div class="calculator-results">
+<div class="result-item">
+<span data-i18n="calc-result-loss">Potentieller Jahresverlust:</span>
+<span class="result-value" id="annual-loss">CHF 0</span>
+</div>
+<div class="result-item highlight">
+<span data-i18n="calc-result-recovery">Mögliche Rückgewinnung:</span>
+<span class="result-value" id="potential-recovery">CHF 0</span>
+</div>
+</div>
+</div>
+<p class="calculator-note" data-i18n="calc-disclaimer">Berechnungen sind Richtwerte basierend auf Branchenstudien</p>
+</div>
+</section>
+<!-- Compliance -->
+<section class="compliance" id="compliance">
+<div class="container">
+<div class="compliance-grid">
+<div class="compliance-item">
+<div class="compliance-icon">🛡️</div>
+<h3 data-i18n="compliance-1-title">Swiss Data Protection</h3>
+<p data-i18n="compliance-1-text">FADP/DSG compliant</p>
+</div>
+<div class="compliance-item">
+<div class="compliance-icon">🔒</div>
+<h3 data-i18n="compliance-2-title">Recording Policy</h3>
+<p data-i18n="compliance-2-text">Nach Kundenreglement mit Vorabinformation</p>
+</div>
+<div class="compliance-item">
+<div class="compliance-icon">🚨</div>
+<h3 data-i18n="compliance-3-title">Emergency Escalation</h3>
+<p data-i18n="compliance-3-text">Sofortige Weiterleitung an Menschen</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+<div class="container">
+<h2 class="section-title" data-i18n="faq-title">Häufig gestellte Fragen</h2>
+<div class="faq-list">
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-1-q">Welche Sprachen werden unterstützt?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-1-a">Die KI antwortet auf Deutsch (Standard: Hochdeutsch), Französisch, Italienisch und Englisch. Sie kann Schweizerdeutsch höflich auf Hochdeutsch umleiten.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-2-q">Muss ich meine Telefonnummer ändern?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-2-a">Nein. Wir leiten Ihre bestehende Nummer einfach per SIP- oder PBX-Routing an den KI-Agenten weiter. Ihre Kunden wählen weiterhin dieselbe Nummer.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-3-q">Wie lange dauert die Einrichtung?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-3-a">Eine Demo kann in 1–2 Tagen fertig sein. Eine vollständige Produktionseinrichtung, einschließlich Kalender- und CRM-Integration, dauert in der Regel etwa eine Woche.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-4-q">Ist eine Terminbuchung möglich?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-4-a">Ja. Die KI kann Ihren Google/Outlook-Kalender prüfen und freie Termine vorschlagen. Bestätigte Anfragen werden für Ihre Mitarbeiter als „Ausstehend durch KI“ protokolliert.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-5-q">Wie funktioniert die Übergabe an Menschen?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-5-a">Der Anrufer kann jederzeit nach einem Mitarbeiter fragen oder die „0“ drücken. Ist niemand frei, protokolliert das System eine Rückrufanfrage.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-6-q">Werden Anrufe aufgezeichnet?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-6-a">Standardmäßig nicht. Wenn eine Aufzeichnung erforderlich ist, hört der Anrufer zunächst eine Zustimmungserklärung. Die Aufbewahrung ist konfigurierbar (z. B. automatische Löschung nach 30 Tagen).</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-7-q">Wie sicher sind meine Daten?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-7-a">Alle Daten werden gemäß dem Schweizer Datenschutzgesetz verarbeitet. Es werden nur minimale personenbezogene Daten gespeichert. Protokolle können in schweizerisch/EU-konformen Speichermedien aufbewahrt werden.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-8-q">Für welche Branchen ist es geeignet?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-8-a">Dies gilt insbesondere für Kliniken, Zahnärzte, Hotels, Restaurants, Salons und Dienstleister, bei denen jeder verpasste Anruf Umsatzeinbußen bedeutet.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-9-q">Was kostet der Service?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-9-a">Typische Kunden zahlen weniger als die Kosten für eine Teilzeit-Rezeptionistin: Ab 499 CHF/Monat, je nach Ausstattung.</p>
+</div>
+</div>
+<div class="faq-item">
+<button class="faq-question">
+<span data-i18n="faq-10-q">Was sind die nächsten Schritte?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer">
+<p data-i18n="faq-10-a">Buchen Sie einen Demo-Anruf. Wir zeigen Ihnen, wie es mit Ihrer eigenen Nummer funktioniert, und richten in weniger als einer Woche einen Piloten ein.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Founder -->
+<section class="about" id="about">
+<div class="container">
+<div class="founder-card">
+<div class="founder-photo">
+<img alt="Tymofii Bondar" class="founder-image" src="founder.jpg"/>
+</div>
+<div class="founder-content">
+<h3>Tymofii Bondar</h3>
+<p class="founder-title" data-i18n="founder-title">Gründer &amp; CEO</p>
+<p data-i18n="founder-bio">Seit 4 Jahren im Berner Oberland. Arbeite mit KI-Automatisierung seit mehreren Jahren, Fokus auf messbare Ergebnisse für KMU. AlpenAgent verbindet pragmatisches Engineering mit lokaler Verantwortung: klare Ziele, transparente Prozesse, saubere Umsetzung nach Schweizer Standards.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact -->
+<!-- Contact (Calendly) -->
+<section class="calendly-section" id="contact">
+<!-- Calendly inline widget begin -->
+<div class="calendly-inline-widget" data-url="https://calendly.com/timbond864" style="min-width:320px;height:700px;"></div>
+<script async="" src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+<!-- Calendly inline widget end -->
+</section>
+<!-- Privacy Modal -->
+<div class="modal hidden" id="privacy-modal">
+<div class="modal-content">
+<button class="modal-close">×</button>
+<h2 data-i18n="privacy-title">Datenschutzerklärung</h2>
+<div class="privacy-content" id="privacy-content"></div>
+</div>
+</div>
+<!-- Imprint Modal -->
+<div class="modal hidden" id="imprint-modal">
+<div class="modal-content">
+<button class="modal-close">×</button>
+<h2 data-i18n="imprint-title">Impressum</h2>
+<div class="imprint-content" id="imprint-content"></div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-content">
+<div class="flex flex-col">
+<div class="footer-brand">
+<img alt="AlpenAgent Logo" class="logo-image footer-logo" src="logo.png"/>
+<span>AlpenAgent</span>
+</div>
+<div aria-label="Social links" class="socials">
+<a aria-label="Instagram" data-i18n="social-instagram" href="https://www.instagram.com/ai.rezeption.ch" rel="noopener noreferrer" target="_blank">
+<svg height="24px" version="1.1" viewbox="0 0 20 20" width="24px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g fill="none" fill-rule="evenodd" id="Page-1" stroke="none" stroke-width="1">
+<g fill="#ffffff" id="Dribbble-Light-Preview" transform="translate(-340.000000, -7439.000000)">
+<g id="icons" transform="translate(56.000000, 160.000000)">
+<path d="M289.869652,7279.12273 C288.241769,7279.19618 286.830805,7279.5942 285.691486,7280.72871 C284.548187,7281.86918 284.155147,7283.28558 284.081514,7284.89653 C284.035742,7285.90201 283.768077,7293.49818 284.544207,7295.49028 C285.067597,7296.83422 286.098457,7297.86749 287.454694,7298.39256 C288.087538,7298.63872 288.809936,7298.80547 289.869652,7298.85411 C298.730467,7299.25511 302.015089,7299.03674 303.400182,7295.49028 C303.645956,7294.859 303.815113,7294.1374 303.86188,7293.08031 C304.26686,7284.19677 303.796207,7282.27117 302.251908,7280.72871 C301.027016,7279.50685 299.5862,7278.67508 289.869652,7279.12273 M289.951245,7297.06748 C288.981083,7297.0238 288.454707,7296.86201 288.103459,7296.72603 C287.219865,7296.3826 286.556174,7295.72155 286.214876,7294.84312 C285.623823,7293.32944 285.819846,7286.14023 285.872583,7284.97693 C285.924325,7283.83745 286.155174,7282.79624 286.959165,7281.99226 C287.954203,7280.99968 289.239792,7280.51332 297.993144,7280.90837 C299.135448,7280.95998 300.179243,7281.19026 300.985224,7281.99226 C301.980262,7282.98483 302.473801,7284.28014 302.071806,7292.99991 C302.028024,7293.96767 301.865833,7294.49274 301.729513,7294.84312 C300.829003,7297.15085 298.757333,7297.47145 289.951245,7297.06748 M298.089663,7283.68956 C298.089663,7284.34665 298.623998,7284.88065 299.283709,7284.88065 C299.943419,7284.88065 300.47875,7284.34665 300.47875,7283.68956 C300.47875,7283.03248 299.943419,7282.49847 299.283709,7282.49847 C298.623998,7282.49847 298.089663,7283.03248 298.089663,7283.68956 M288.862673,7288.98792 C288.862673,7291.80286 291.150266,7294.08479 293.972194,7294.08479 C296.794123,7294.08479 299.081716,7291.80286 299.081716,7288.98792 C299.081716,7286.17298 296.794123,7283.89205 293.972194,7283.89205 C291.150266,7283.89205 288.862673,7286.17298 288.862673,7288.98792 M290.655732,7288.98792 C290.655732,7287.16159 292.140329,7285.67967 293.972194,7285.67967 C295.80406,7285.67967 297.288657,7287.16159 297.288657,7288.98792 C297.288657,7290.81525 295.80406,7292.29716 293.972194,7292.29716 C292.140329,7292.29716 290.655732,7290.81525 290.655732,7288.98792" id="instagram-[#167]"></path>
+</g>
+</g>
+</g>
+</svg>
+</a>
+<a aria-label="WhatsApp" data-i18n="social-whatsapp" href="https://wa.me/41315880146" rel="noopener noreferrer" target="_blank">
+<svg fill="none" height="26px" viewbox="0 0 24 24" width="26px" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M3.50002 12C3.50002 7.30558 7.3056 3.5 12 3.5C16.6944 3.5 20.5 7.30558 20.5 12C20.5 16.6944 16.6944 20.5 12 20.5C10.3278 20.5 8.77127 20.0182 7.45798 19.1861C7.21357 19.0313 6.91408 18.9899 6.63684 19.0726L3.75769 19.9319L4.84173 17.3953C4.96986 17.0955 4.94379 16.7521 4.77187 16.4751C3.9657 15.176 3.50002 13.6439 3.50002 12ZM12 1.5C6.20103 1.5 1.50002 6.20101 1.50002 12C1.50002 13.8381 1.97316 15.5683 2.80465 17.0727L1.08047 21.107C0.928048 21.4637 0.99561 21.8763 1.25382 22.1657C1.51203 22.4552 1.91432 22.5692 2.28599 22.4582L6.78541 21.1155C8.32245 21.9965 10.1037 22.5 12 22.5C17.799 22.5 22.5 17.799 22.5 12C22.5 6.20101 17.799 1.5 12 1.5ZM14.2925 14.1824L12.9783 15.1081C12.3628 14.7575 11.6823 14.2681 10.9997 13.5855C10.2901 12.8759 9.76402 12.1433 9.37612 11.4713L10.2113 10.7624C10.5697 10.4582 10.6678 9.94533 10.447 9.53028L9.38284 7.53028C9.23954 7.26097 8.98116 7.0718 8.68115 7.01654C8.38113 6.96129 8.07231 7.046 7.84247 7.24659L7.52696 7.52195C6.76823 8.18414 6.3195 9.2723 6.69141 10.3741C7.07698 11.5163 7.89983 13.314 9.58552 14.9997C11.3991 16.8133 13.2413 17.5275 14.3186 17.8049C15.1866 18.0283 16.008 17.7288 16.5868 17.2572L17.1783 16.7752C17.4313 16.5691 17.5678 16.2524 17.544 15.9269C17.5201 15.6014 17.3389 15.308 17.0585 15.1409L15.3802 14.1409C15.0412 13.939 14.6152 13.9552 14.2925 14.1824Z" fill="#ffffff" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</div>
+<div class="footer-links">
+<a href="#" id="privacy-link">Privacy Policy</a>
+<a href="#" id="imprint-link">Imprint</a>
+<a href="#" onclick="openCookieSettings()">Cookie-Einstellungen</a>
+</div>
+<div class="footer-copyright">
+<span data-i18n="footer-copyright">© 2025 AlpenAgent. Alle Rechte vorbehalten.</span>
+</div>
+</div>
+</div>
+</footer>
+<script src="app.js"></script>
+<!-- Cookie Banner -->
+<div aria-label="Cookie notice" aria-live="polite" class="cookie-banner hidden" id="cookie-banner" role="dialog">
+<div class="cookie-banner__inner">
+<p class="cookie-banner__text">
+<strong>Wir verwenden Cookies</strong><br/>
+          Einige sind technisch notwendig, andere für Statistik (Google Analytics) oder Marketing (Facebook Pixel).<br/>
+          Sie können alle akzeptieren oder nur notwendige zulassen. Mehr dazu in unserer <a href="#" id="cookie-privacy-link">Datenschutzerklärung</a>.
+        </p>
+<div class="cookie-banner__actions">
+<button class="btn btn--primary" id="cookie-accept-all">Alle akzeptieren</button>
+<button class="btn btn--ghost" id="cookie-accept-necessary">Nur notwendige</button>
+</div>
+</div>
+</div>
+<script>
+    // Consent defaults (Consent Mode) — denied by default
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied'
+    });
+
+    (function(){
+      function setConsent(obj){
+        try { localStorage.setItem('cookieConsent', JSON.stringify(obj)); } catch(e){}
+      }
+      function getConsent(){
+        try { return JSON.parse(localStorage.getItem('cookieConsent') || '{}'); } catch(e){ return {}; }
+      }
+
+      function loadAnalytics(){
+        if (window.__ga_loaded) return;
+        window.__ga_loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GQXSYE1GNZ';
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function(){ dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-GQXSYE1GNZ', { 'anonymize_ip': true });
+      }
+
+      function loadPixel(){
+        if (window.__fbq_loaded) return;
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('consent','grant');
+        fbq('init','663453799668079');
+        fbq('track','PageView');
+        window.__fbq_loaded = true;
+      }
+
+      function applyConsent(){
+        var c = getConsent();
+        if (c.analytics){
+          gtag('consent','update',{ analytics_storage: 'granted', ad_storage: 'granted' });
+          loadAnalytics();
+        }
+        if (c.marketing){
+          loadPixel();
+        }
+      }
+
+      function showBanner(){
+        var el = document.getElementById('cookie-banner');
+        if (el) el.classList.remove('hidden');
+      }
+      function hideBanner(){
+        var el = document.getElementById('cookie-banner');
+        if (el) el.classList.add('hidden');
+      }
+
+      document.addEventListener('DOMContentLoaded', function(){
+        var c = getConsent();
+        if (!('analytics' in c) && !('marketing' in c)) {
+          showBanner();
+        } else {
+          applyConsent();
+        }
+        var bAll = document.getElementById('cookie-accept-all');
+        var bNec = document.getElementById('cookie-accept-necessary');
+        if (bAll) bAll.addEventListener('click', function(){
+          setConsent({analytics:true, marketing:true}); applyConsent(); hideBanner();
+        });
+        if (bNec) bNec.addEventListener('click', function(){
+          setConsent({analytics:false, marketing:false}); applyConsent(); hideBanner();
+        });
+        var privacyLink = document.getElementById('cookie-privacy-link');
+        if (privacyLink) privacyLink.addEventListener('click', function(e){ e.preventDefault(); hideBanner(); var pm=document.getElementById('privacy-modal'); if(pm) pm.classList.remove('hidden'); });
+      });
+
+      // Expose cookie settings opener for footer link
+      window.openCookieSettings = function(){
+        var el = document.getElementById('cookie-banner');
+        if (el) el.classList.remove('hidden');
+      };
+    })();
+    </script>
+<!-- Intercom Messenger (anonymous, no JWT) -->
+<script>
+      window.intercomSettings = {
+        api_base: "https://api-iam.intercom.io",
+        app_id: "lpaltr7d"
+      };
+    </script>
+<script>
+      (function(){var w=window;var ic=w.Intercom;if(typeof ic==="function"){ic('reattach_activator');ic('update',w.intercomSettings);}else{var d=document;var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};w.Intercom=i;var l=function(){var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://widget.intercom.io/widget/lpaltr7d';var x=d.getElementsByTagName('script')[0];x.parentNode.insertBefore(s,x);};if(document.readyState==='complete'){l();}else if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})();
+    </script>
+</body>
+</html>
